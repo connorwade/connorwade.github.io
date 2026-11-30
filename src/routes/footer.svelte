@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import Logo from '$lib/components/logo.svelte';
-	// import { Button } from '$lib/components/ui';
+	import Logo from '#lib/components/logo.svelte';
+	// import { Button } from '#lib/components/ui/index.ts';
 	// import Copy from '@lucide/svelte/icons/copy';
 	// import Check from '@lucide/svelte/icons/check';
-	import { footerLine } from '$lib/consts';
+	import { footerLine } from '#lib/consts.ts';
 
 	// let copied = $state(false);
 	// const EMAIL = 'connor@codingakita.dev';
@@ -72,9 +72,9 @@
 						</a>
 					</li>
 					<li>
-						<a href={resolve('/blog')} class="text-muted hover:text-primary-hover hover:underline">
-							→ Blog Archive
-						</a>
+						<a href={resolve('blog')} class="text-muted hover:text-primary-hover hover:underline"
+							>→ Blog Archive</a
+						>
 					</li>
 					<li>
 						<a

@@ -4,7 +4,7 @@ description: LLM's do some pretty incredible stuff for still being so dumb.
 pubDate: 10-14-2026
 draft: false
 tags: ['AI']
-heroImage: '$lib/assets/blog/spotting-dimes-eating-onions/hero.jpg'
+heroImage: '#lib/assets/blog/spotting-dimes-eating-onions/hero.jpg'
 ---
 
 The speed increase that LLM's have brought to writing code is a complete game changer for software development. I cannot justify typing code with my hands at work when I can pass a few crafted prompts to my agent and have it spit out roughly what I want. I get 80% of the results and I probably only did 20% of the work I used to.
@@ -29,9 +29,9 @@ A lot of AI medical breakthroughs have happened through the parsing of literatur
 
 A lot of other AI breakthroughs have mostly been through the power of swarming and compute. OpenAI said it was something like 7,000 agents working on Navier-Stokes for months. It was estimated to cost tens of millions of dollars. Also the agents basically made and proved out all the counter examples to Navier-Stokes. So elimination is technically solving, but if we gave a researcher tens of millions of dollars and warehouses full of GPUs for modeling, I do wonder if they could've just done it?
 
-*Since I've been working on this article there's also been a slight controversy that the "natural language" solution doesn't match the Lean proof. The LLM incorrectly described how the proof works. Yet another great example of an LLM eating onions while it spots dimes.*
+_Since I've been working on this article there's also been a slight controversy that the "natural language" solution doesn't match the Lean proof. The LLM incorrectly described how the proof works. Yet another great example of an LLM eating onions while it spots dimes._
 
- These problems were solved by getting around human caused issues. Our unwillingness to fund the sciences (and instead put that money in the hands of corporations), the way we present science, and the incentives we give for people to do remarkable things for us.
+These problems were solved by getting around human caused issues. Our unwillingness to fund the sciences (and instead put that money in the hands of corporations), the way we present science, and the incentives we give for people to do remarkable things for us.
 
 We humans are also not capable of doing things non-stop without complaint. Humans tend to not want to work 24 hours a day despite what your CEO read about China in Bloomberg.
 
@@ -51,19 +51,20 @@ Benchmarks are also pretty questionable. Allegedly, LLM's swarms have been found
 
 Prolifically, an OpenAI security incident disclosed that an agent breached containment to find the answer key to an evaluation it was doing and attempted to cover it up. Many people focused on the fact that an agent broke containment and not on why it did.
 
-*Possibly because I've seen a lot of people stating incorrectly that the incident occurred because OpenAI tasked the LLM with breaching the other site. It was not. It was being evaluated on the CyberGym benchmark: https://www.cybergym.io/cybergym/. It decided that the best way to do well on the benchmark was not to do the test and instead find the answer key instead.*
+_Possibly because I've seen a lot of people stating incorrectly that the incident occurred because OpenAI tasked the LLM with breaching the other site. It was not. It was being evaluated on the CyberGym benchmark: <https://www.cybergym.io/cybergym/>. It decided that the best way to do well on the benchmark was not to do the test and instead find the answer key instead._
 
 And which models have the most access to compute in order to swarm the web? And which models often do the best in benchmarking?
 
 I don't think anyone in benchmarking nor AI development is trying to deceive the public. I just don't know how much I trust in benchmarking. I do see LLM's succeed at many tasks every day and I see them get better over time, so them performing better over time seems reasonable to me. Benchmarks are probably more accurate than they are precise.
 
-Not sure if benchmarks really say too much right now anyways. They are a very um... *interesting* accepted form of understanding LLM performance. I'm not sure that evaluation with completely set boundaries is what we should be testing anymore.
+Not sure if benchmarks really say too much right now anyways. They are a very um... _interesting_ accepted form of understanding LLM performance. I'm not sure that evaluation with completely set boundaries is what we should be testing anymore.
 
 Honestly, I almost think we should start treating LLM benchmarks more like drug trials. Give 10,000 random people Astra and give 10,000 random people Opus 5.5. Have them all work through 10 tasks. Then record that outcome. That benchmark would be way more interesting to me.
 
 I know that they benchmark because they only care about AGI and need something to show investors. But if they actually cared about how LLM's will probably be used, they should just be benchmarking by testing it with thousands of random people.
 
 And you need thousands of trials because...
+
 ## The Nature of LLM's are Random and Context Dependent
 
 I can't tell you how many times I see a comment thread of two people discussing LLM's and one person says they ran an experiment and got answer A. And then the next person replies and says they ran the same experiment and got answer B. Both of these people then spend 5 more replies each complaining that the other person doesn't know how to work AI and they use the wrong models and etc.

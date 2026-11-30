@@ -1,9 +1,10 @@
 <script lang="ts">
 	import { page } from '$app/state';
-	import Article from '$lib/components/article.svelte';
-	import { domain } from '$lib/consts';
+	import Article from '#lib/components/article.svelte';
+	import { domain } from '#lib/consts.ts';
 	import BlogHeader from './blog-header.svelte';
 	import AuthorCard from './author-card.svelte';
+	import type { Picture } from '@sveltejs/enhanced-img';
 
 	let { data } = $props();
 
@@ -62,7 +63,7 @@
 
 <div class="mx-auto max-w-4xl py-4 sm:py-6">
 	<BlogHeader
-		heroImage={data.heroImageModule}
+		heroImage={data.heroImageModule as Picture | string}
 		title={data.metadata.title}
 		description={data.metadata.description}
 		pubDate={data.metadata.pubDate}

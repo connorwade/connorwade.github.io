@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { getClient } from '$lib/client.svelte';
-	import { Button } from '$lib/components/ui';
+	import { getClient } from '#lib/client.svelte.ts';
+	import { Button } from '#lib/components/ui/index.ts';
 	import Moon from '@lucide/svelte/icons/moon';
 	import Sun from '@lucide/svelte/icons/sun';
 	import MonitorCog from '@lucide/svelte/icons/monitor-cog';

@@ -1,9 +1,9 @@
 <script lang="ts">
 	import ArticleCard from '../article-card.svelte';
-	import { Input, Button, SectionHeader, Card } from '$lib/components/ui';
+	import { Input, Button, SectionHeader, Card } from '#lib/components/ui/index.ts';
 	import Search from '@lucide/svelte/icons/search';
 	import { SvelteSet } from 'svelte/reactivity';
-	import { blogEyebrow } from '$lib/consts.js';
+	import { blogEyebrow } from '#lib/consts.js';
 
 	let { data } = $props();
 

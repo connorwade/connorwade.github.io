@@ -2,13 +2,13 @@
 	import ArticleCard from './article-card.svelte';
 	import { getPostsMetadata } from '../lib/posts/posts.remote';
 	import { resolve } from '$app/paths';
-	import { Button, Badge, Card, StatusPill, SectionHeader } from '$lib/components/ui';
+	import { Button, Badge, Card, StatusPill, SectionHeader } from '#lib/components/ui/index.ts';
 	import ArrowRight from '@lucide/svelte/icons/arrow-right';
 	import BookOpen from '@lucide/svelte/icons/book-open';
 	import Sparkles from '@lucide/svelte/icons/sparkles';
-	import { headlineStatus, headlineTitle, tagline } from '$lib/consts';
+	import { headlineStatus, headlineTitle, tagline } from '#lib/consts.ts';
 	import { SvelteSet } from 'svelte/reactivity';
-	import type { BadgeVariant } from '$lib/components/ui/badge.svelte';
+	import type { BadgeVariant } from '#lib/components/ui/badge.svelte';
 
 	const postsMetadata = await getPostsMetadata();
 	const headTags = new SvelteSet();
@@ -61,7 +61,7 @@
 
 			<!-- Action Buttons -->
 			<div class="flex flex-wrap items-center gap-3 pt-4">
-				<Button href={resolve('/blog')} variant="primary">
+				<Button href={resolve('blog')} variant="primary">
 					<BookOpen class="size-4" />
 					<span>Explore Blog</span>
 				</Button>
@@ -83,7 +83,7 @@
 		<SectionHeader eyebrow="From The Archive" title="Featured & Recent Articles">
 			{#snippet action()}
 				<a
-					href={resolve('/blog')}
+					href={resolve('blog')}
 					class="group inline-flex items-center gap-1.5 font-mono text-xs font-bold tracking-wider text-foreground uppercase transition-colors hover:text-primary-hover sm:text-sm"
 				>
 					<span>View All</span>

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import CustomIcon from './custom-icon.svelte';
-	import { Button } from '$lib/components/ui';
+	import { Button } from '#lib/components/ui/index.ts';
 </script>
 
 <div class="flex items-center gap-2">

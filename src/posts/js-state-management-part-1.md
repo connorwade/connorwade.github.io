@@ -7,9 +7,9 @@ draft: false
 ---
 
 <script>
-    import State1Img from '$lib/assets/blog/state-part-1/state1.png';
-    import State2Img from '$lib/assets/blog/state-part-1/state2.png';
-    import State3Img from '$lib/assets/blog/state-part-1/state3.png';
+    import State1Img from '#lib/assets/blog/state-part-1/state1.png';
+    import State2Img from '#lib/assets/blog/state-part-1/state2.png';
+    import State3Img from '#lib/assets/blog/state-part-1/state3.png';
 </script>
 
 This is the first of a series of articles exploring lots of different rendering and state management techniques for vanilla JavaScript. I'm not necessarily saying, "these are the best possible ways of doing this." I'm only saying, "this is a way that works and might make a good solution for your use case." Along the way, I'll try and discuss some of the inner-workings of JavaScript that make this all "tick", so to say.
@@ -140,7 +140,7 @@ So what makes the object special in JavaScript? An object is more like a pointer
 
 So by using the object, we are really passing around memory addresses for the values we want to change, meaning that they are constant in memory.
 
-"**Wait, isn't that how React works though?**"
+"_Wait, isn't that how React works though?_"
 
 Well, React, might _look_ like it works that way, but the reality is that under the hood, `setState` in React is assigning work to the virtual DOM, not really just updating the state in straightforward manner. So when you call `setState`, you update the variable in the same scope, and then work is assigned to the virtual DOM to update it with a render. The way I am showing state management is more similar to how Svelte and Vue handle it. (And maybe React19 too, I haven't gotten to see how it works yet.)
 

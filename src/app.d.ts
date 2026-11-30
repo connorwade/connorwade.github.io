@@ -1,6 +1,6 @@
 // See https://svelte.dev/docs/kit/types#app.d.ts
 // for information about these interfaces
-import type { AppCookie } from '$lib/global-schema';
+import type { AppCookie } from '#lib/global-schema';
 
 declare global {
 	namespace App {

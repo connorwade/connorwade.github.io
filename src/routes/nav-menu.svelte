@@ -1,7 +1,7 @@
 <script lang="ts">
 	import type { ClassValue } from 'svelte/elements';
 	import HeaderLink from './header-link.svelte';
-	import CustomIcon from '$lib/components/custom-icon.svelte';
+	import CustomIcon from '#lib/components/custom-icon.svelte';
 
 	let {
 		orientation = 'horizontal',

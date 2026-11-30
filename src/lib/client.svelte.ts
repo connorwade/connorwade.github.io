@@ -1,9 +1,10 @@
 import { createContext } from 'svelte';
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import * as z from 'zod';
 
 const zThemeMode = z.enum(['light', 'dark', 'system']);
 
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
 const zThemeSettings = z.object({
 	mode: zThemeMode
 });
@@ -46,6 +47,7 @@ class Client {
 
 	private applyThemeToDocument = (themeMode: ZThemeSettings['mode']) => {
 		if (!browser) return;
+
 		const isDark =
 			themeMode === 'dark' ||
 			(themeMode === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);

@@ -1,8 +1,8 @@
 <script lang="ts">
-	import type { PostMetadata } from '$lib/posts/index';
+	import type { PostMetadata } from '#lib/posts/index.ts';
 	import { resolve } from '$app/paths';
-	import FormattedDate from '$lib/components/formatted-date.svelte';
-	import { Card, Badge } from '$lib/components/ui';
+	import FormattedDate from '#lib/components/formatted-date.svelte';
+	import { Card, Badge } from '#lib/components/ui/index.ts';
 	import ArrowRight from '@lucide/svelte/icons/arrow-right';
 
 	let {
