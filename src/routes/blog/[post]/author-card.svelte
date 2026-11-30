@@ -1,7 +1,7 @@
 <script lang="ts">
-	import headshot from '$lib/assets/good_enough2.png?enhanced';
-	import SocialBar from '$lib/components/social-bar.svelte';
-	import { Card } from '$lib/components/ui';
+	import headshot from '#lib/assets/good_enough2.png?enhanced';
+	import SocialBar from '#lib/components/social-bar.svelte';
+	import { Card } from '#lib/components/ui/index.ts';
 </script>
 
 <Card class="mt-12 flex flex-col items-center gap-6 p-6 sm:flex-row sm:items-start sm:p-8">

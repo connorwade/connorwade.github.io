@@ -2,7 +2,7 @@ import { z } from 'zod';
 import { error } from '@sveltejs/kit';
 import { zPostMetadata, type PostMetadata } from './types';
 
-export const enhancedImages = import.meta.glob('$lib/assets/**/*.{jpg,jpeg,png,webp,avif}', {
+export const enhancedImages = import.meta.glob('#lib/assets/**/*.{jpg,jpeg,png,webp,avif}', {
 	query: { enhanced: true },
 	import: 'default'
 });

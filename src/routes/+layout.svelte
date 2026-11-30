@@ -1,11 +1,12 @@
 <script lang="ts">
 	import './layout.css';
-	import favicon from '$lib/assets/favicon.svg';
+	import favicon from '#lib/assets/favicon.svg';
 	import NavBar from './nav-bar.svelte';
 	import Footer from './footer.svelte';
 	import { fly } from 'svelte/transition';
 	import { page } from '$app/state';
-	import Client, { setClient } from '$lib/client.svelte.js';
+	import Client, { setClient } from '#lib/client.svelte.js';
+	import '@twinkleplop/theme-material';
 
 	let { children, data } = $props();
 

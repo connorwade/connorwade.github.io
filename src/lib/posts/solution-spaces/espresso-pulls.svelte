@@ -1,9 +1,9 @@
 <script lang="ts">
-	import Badge from '$lib/components/ui/badge.svelte';
-	import Range from '$lib/components/ui/range.svelte';
+	import Badge from '#lib/components/ui/badge.svelte';
+	import Range from '#lib/components/ui/range.svelte';
 	import { Axis, Chart, Highlight, Layer, Rule, Spline, Tooltip } from 'layerchart';
 	import { scaleLinear } from 'd3-scale';
-	import Card from '$lib/components/ui/card.svelte';
+	import Card from '#lib/components/ui/card.svelte';
 
 	// Parameters
 	interface ShotParameters {

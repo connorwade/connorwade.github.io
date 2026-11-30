@@ -1,4 +1,4 @@
-import { getPost, fetchPostsMetadata } from '$lib/posts';
+import { getPost, fetchPostsMetadata } from '#lib/posts/index.ts';
 import { error } from '@sveltejs/kit';
 import type { EntryGenerator } from './$types';
 

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { onMount, type Snippet } from 'svelte';
-	import { Button, Card } from '$lib/components/ui';
+	import { Button, Card } from '#lib/components/ui/index.ts';
 	import ListOrdered from '@lucide/svelte/icons/list-ordered';
 	import ArrowUp from '@lucide/svelte/icons/arrow-up';
 	import X from '@lucide/svelte/icons/x';

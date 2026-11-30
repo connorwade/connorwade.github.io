@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
-	import Logo from '$lib/components/logo.svelte';
+	import Logo from '#lib/components/logo.svelte';
 	import NavMenu from './nav-menu.svelte';
 	import ThemeController from './theme-controller.svelte';
-	import CustomIcon from '$lib/components/custom-icon.svelte';
-	import { Button } from '$lib/components/ui';
+	import CustomIcon from '#lib/components/custom-icon.svelte';
+	import { Button } from '#lib/components/ui/index.ts';
 	import Menu from '@lucide/svelte/icons/menu';
 	import X from '@lucide/svelte/icons/x';
 	import { slide } from 'svelte/transition';
@@ -17,7 +17,7 @@
 	// Close mobile menu whenever navigation occurs
 	$effect(() => {
 		// Track pathname changes
-		page.url.pathname;
+		void page.url.pathname;
 		mobileMenuIsOpen = false;
 	});
 </script>

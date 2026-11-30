@@ -7,9 +7,9 @@ tags: ['coding']
 ---
 
 <script>
-    import RenderTaskImg from '$lib/assets/blog/about-rendering-1/render-task.png';
-    import MainThreadImg from '$lib/assets/blog/about-rendering-1/main-thread-execution.png';
-    import PerfRecordImg from '$lib/assets/blog/about-rendering-1/performance-record.png';
+    import RenderTaskImg from '#lib/assets/blog/about-rendering-1/render-task.png';
+    import MainThreadImg from '#lib/assets/blog/about-rendering-1/main-thread-execution.png';
+    import PerfRecordImg from '#lib/assets/blog/about-rendering-1/performance-record.png';
 </script>
 
 This is an article I've wanted to write for a while now. I haven't ever been too sure how to present it. I've attempted to create tutorials and examples of what I'm talking about, but this is more of a mental model for page performance than an actually practical guide. I'll try my best to make it practical, but hopefully what you really walk away with from this is a new frame of thought to approach problems from.

@@ -1,9 +1,10 @@
 <script lang="ts">
-	import FormattedDate from '$lib/components/formatted-date.svelte';
+	import FormattedDate from '#lib/components/formatted-date.svelte';
 	import { resolve } from '$app/paths';
-	import { Badge, Card } from '$lib/components/ui';
+	import { Badge, Card } from '#lib/components/ui/index.ts';
 	import ArrowLeft from '@lucide/svelte/icons/arrow-left';
 	import Calendar from '@lucide/svelte/icons/calendar';
+	import type { Picture } from '@sveltejs/enhanced-img';
 
 	let {
 		heroImage,
@@ -13,8 +14,7 @@
 		updatedDate,
 		tags = []
 	}: {
-		// eslint-disable-next-line @typescript-eslint/no-explicit-any
-		heroImage?: any;
+		heroImage?: string | Picture;
 		title: string;
 		description: string;
 		pubDate: Date;
@@ -29,7 +29,7 @@
 		class="flex flex-wrap items-center justify-between gap-3 border-b-2 border-border-subtle pb-4"
 	>
 		<a
-			href={resolve('/blog')}
+			href={resolve('blog')}
 			class="group inline-flex items-center gap-1.5 font-mono text-xs font-bold tracking-wider text-foreground uppercase no-underline hover:text-primary-hover"
 		>
 			<ArrowLeft class="size-3.5 transition-transform group-hover:-translate-x-1" />
@@ -72,7 +72,8 @@
 
 	{#if heroImage}
 		<div class="overflow-hidden border-2 border-border shadow-brutal-sm">
-			<enhanced:img src={heroImage} alt={title} class="max-h-120 w-full object-cover" />
+			<enhanced:img src={heroImage} alt={title} class="max-h-120 w-full object-cover"
+			></enhanced:img>
 		</div>
 	{/if}
 </Card>

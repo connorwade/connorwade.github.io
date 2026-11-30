@@ -7,24 +7,24 @@ tags: ['coding']
 ---
 
 <script>
-    import StaticRenderingImg from '$lib/assets/blog/rendering-strategies/static-rendering.png';
-    import ServerRenderingImg from '$lib/assets/blog/rendering-strategies/server-rendering.png';
-    import ClientRenderingImg from '$lib/assets/blog/rendering-strategies/client-rendering.png';
+    import StaticRenderingImg from '#lib/assets/blog/rendering-strategies/static-rendering.png';
+    import ServerRenderingImg from '#lib/assets/blog/rendering-strategies/server-rendering.png';
+    import ClientRenderingImg from '#lib/assets/blog/rendering-strategies/client-rendering.png';
 </script>
 
 In the world of web development, we are currently spoiled for choice in frameworks. And never before I have witnessed quite so many people choosing to forsake the frameworks and build-systems of the past in favor of rolling their own for their websites. And it's not hard to understand why. Since 2016, React has absolutely dominated the web in one form or another. For all that React does right, it does so much wrong. Whether we like it or not, React pushed the entire web towards client-side rendering (CSR). It didn't help that the next most popular framework, Vue, was also entirely client-side. It really wasn't until Next.js began making waves in 2018 that JavaScript developers started to accept Server-Side Rendering (SSR) yet again. (Though lots of other language developers never left it.) And now, we have frameworks like Sveltekit and Next.js (and many others) that support SSR, CSR, static rendering, and sometimes flipping between all three depending on the page. But do developers really understand what they are committing to when picking a rendering style? Or are we all just building websites with Next.js and Vue because that's what we were told to do?
 
 ## What are the common rendering strategies?
 
-If you understand rendering strategies already, you're probably okay to skip ahead. For everyone else, let's give a quick recap on how the web works: user opens browser, user types in your URL, a server reads the URL and serves back an HTML document, the browser renders that HTML document to the DOM, and then that is the web page that the user sees. When an HTML document comes with pretty much all the content already on the page and it gets rendered to the DOM without a lot of manipulation we call that **static rendering**. It is static because the HTML documents that make up the site are not changing when the user requests them. There's no manipulation of them on the server or client-side.
+If you understand rendering strategies already, you're probably okay to skip ahead. For everyone else, let's give a quick recap on how the web works: user opens browser, user types in your URL, a server reads the URL and serves back an HTML document, the browser renders that HTML document to the DOM, and then that is the web page that the user sees. When an HTML document comes with pretty much all the content already on the page and it gets rendered to the DOM without a lot of manipulation we call that _static rendering_. It is static because the HTML documents that make up the site are not changing when the user requests them. There's no manipulation of them on the server or client-side.
 
 <img src={StaticRenderingImg} alt="Example of static rendering" />
 
-However, just imagine you are an online store owner and you need to make 500 product pages. It seems pretty silly to make them all by hand. It'd be better if you had a database of information and then just had an HTML template you could put that data into as the user requests it and then serve that on demand. This was called **server-side rendering**.
+However, just imagine you are an online store owner and you need to make 500 product pages. It seems pretty silly to make them all by hand. It'd be better if you had a database of information and then just had an HTML template you could put that data into as the user requests it and then serve that on demand. This was called _server-side rendering_.
 
 <img src={ServerRenderingImg} alt="Example of server-side rendering" />
 
-Now imagine you are Facebook in 2010. Everyone is accessing Facebook through their new mobile devices. Server-side rendering timelines and profiles is okay, but mobile internet is slow. Sending a new HTML document that has 90% the same information as the last one you sent doesn't make a lot of sense. It's a waste of compute power for the servers and internet providers. It'd make far more sense to send a single HTML document and build the entire site using DOM manipulation with JavaScript. This way, when a user visits two different profiles, you only retrieve the information that is actually different. This is called **client-side rendering**.
+Now imagine you are Facebook in 2010. Everyone is accessing Facebook through their new mobile devices. Server-side rendering timelines and profiles is okay, but mobile internet is slow. Sending a new HTML document that has 90% the same information as the last one you sent doesn't make a lot of sense. It's a waste of compute power for the servers and internet providers. It'd make far more sense to send a single HTML document and build the entire site using DOM manipulation with JavaScript. This way, when a user visits two different profiles, you only retrieve the information that is actually different. This is called _client-side rendering_.
 
 <img src={ClientRenderingImg} alt="Example of client-side rendering" />
 

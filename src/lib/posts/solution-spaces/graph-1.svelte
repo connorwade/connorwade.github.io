@@ -1,5 +1,5 @@
 <script lang="ts">
-	import Range from '$lib/components/ui/range.svelte';
+	import Range from '#lib/components/ui/range.svelte';
 
 	let param1 = $state(0);
 </script>
